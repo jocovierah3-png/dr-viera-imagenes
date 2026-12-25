@@ -36,6 +36,10 @@ Lo usa la tarea programada diaria de Claude. Desde el 14-oct-2026 Joel APRUEBA c
 
 - Instrucción de Joel (28-oct-2026): soluciones, menos problemas, y el enfoque debe ser IMPACTANTE y ESPECÍFICO, no genérico. Cada imagen parte de un dato concreto que sorprenda o alarme (la cifra más fuerte y real del estudio, un caso reconocible, «esto te pasa a ti»), nunca un consejo de salud general tipo «come sano y haz ejercicio». El golpe sale del dato real; después viene la solución concreta. Límite fijo: la urgencia solo sale del dato verificado, sin miedo inventado, culpa ni exageración.
 
+## Preferencia de Joel (25-dic-2026): idea central clara y emoción
+- Joel pidió mejorar el formato: más entendible y que apele a los sentimientos y preocupaciones, porque costaba captar la idea central.
+- Cómo se aplicó (modelo: `dias/2026-12-25-v2.py`): una sola idea central que se capta en 3 segundos, titular emocional de frases cortas, un dibujo que se entiende sin leer, como máximo una cifra a escala humana («1 de cada 6») y 2 acciones o frases para decir. Letra más grande. Nada de «calculadoras», comparaciones técnicas ni dos barras que haya que interpretar; los límites del estudio van en el pie.
+
 ## Sistema visual (no cambiar)
 - 1080 × 1350 px, fondo blanco. Fuentes: Manrope (texto) + Newsreader (referencias).
 - Paleta: azul marino #102D50, rojo #E92724 (datos/riesgo), amarillo #FFD200 (acento puntual), gris #667085, blanco. Verde solo para beneficio/protección ("Lo que ayuda").
