@@ -80,7 +80,7 @@ def corchos(av):
 <div class="mir">«¡Ábrela ya, que son las 12!»</div>
 <h1 class="k" style="font-size:78px">El corcho llega al ojo<br><em>antes de que parpadees.</em></h1>
 <div class="viz" style="padding:22px 24px 12px">{CORCHO}</div>
-<div class="sub" style="font-size:33px;margin-top:20px">Este mes se publicó el caso de un señor de más de 80 años: <b>un corcho le desprendió la retina.</b> No recuperó toda la vista.</div>
+<div class="sub" style="font-size:33px;margin-top:20px">A un señor de más de 80 años <b>un corcho le desprendió la retina.</b> Su caso se publicó este mes.</div>
 <div class="sh">Para brindar sin sustos:</div>
 <div class="st"><div><i>1</i>Botella bien fría y sin agitarla</div><div><i>2</i>Trapo sobre el corcho, lejos de todos, y gira despacio</div></div>
 <div class="help"><div class="ic">✓</div><p><b class="g">Que el corcho suspire, no que dispare.</b><br><b class="y">Mándaselo al que siempre abre la botella.</b></p></div>
@@ -89,7 +89,7 @@ def corchos(av):
 
 JOBS = {
     'dr-viera-1230-humo-ano-viejo': humo,
-    'dr-viera-1900-corcho-en-el-ojo': corchos,
+    'dr-viera-1900-corcho-en-el-ojo-b': corchos,
 }
 if __name__ == '__main__':
     render(JOBS, pathlib.Path(__file__).resolve().parents[1] / '2026-12-31')
